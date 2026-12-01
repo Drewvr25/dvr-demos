@@ -1,0 +1,3 @@
+# Photo credits (verified Dec 1 2026)
+1. smith-rock-src.jpg: "Smith Rock State Park view" by Patrick Bösiger. CC0 1.0. https://commons.wikimedia.org/wiki/File:Smith_Rock_State_Park_view.jpg (source https://unsplash.com/photos/cRqIwl5xeKI).
+2. three-sisters-src.jpg: "Three Sisters Mountain, Oregon" by Lessa Clayton, 2016-10-22. CC0 1.0 ({{cc-zero}}, FlickreviewR passed 2018-05-21). https://commons.wikimedia.org/wiki/File:Three_Sisters_Mountain,_Oregon_(36587582224).jpg (source https://www.flickr.com/photos/131420410@N05/36587582224/). Original SHA-1 77f312bb0eafe83f17e0e6ee229ec71afc149808 (matches Commons); downscaled to 2400px.
